@@ -3,7 +3,7 @@ Description=BAH
 
 [Service]
 ExecStart=/usr/bin/update.sh
-Type=simple
+Type=oneshot
 
 [Install]
 WantedBy=multi-user.target

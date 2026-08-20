@@ -2,7 +2,7 @@ SUMMARY = "Adafruit CircuitPython DisplayIO SSD1306 driver"
 DESCRIPTION = "This recipe adds Adafruit CircuitPython DisplayIO SSD1306 driver to the layer"
 SECTION = "libs"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/LICENSE.txt;md5=c8a713a68fc526c28e9946d088f455ce"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=f3213ba9d0f21a6274f4bd31edcb7232"
 
 DEPENDS += "python3-setuptools-scm-native"
 

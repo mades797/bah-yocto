@@ -2,7 +2,7 @@ SUMMARY = "Adafruit CircuitPython DisplayIO"
 DESCRIPTION = "This recipe adds Adafruit CircuitPython DisplayIO to the layer"
 SECTION = "libs"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/LICENSE.txt;md5=c8a713a68fc526c28e9946d088f455ce"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=2a21fcca821a506d4c36f7bbecc0d009"
 
 DEPENDS += "python3-setuptools-scm-native"
 

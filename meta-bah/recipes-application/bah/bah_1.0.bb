@@ -4,10 +4,10 @@ SECTION = "app"
 LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=d0c5aeb84cc8f2d4863f96e4424bed86"
 DEPENDS += "python3-setuptools-native python3-wheel-native"
-SRC_URI = "git:///home/maxime/bah/;protocol=file;branch=main \
+SRC_URI = "git:///home/maxime/bah/;protocol=file;branch=feature/audio-outputs \
            file://bah.service \
 "
-SRCREV = "86409945400f1441d312cdd0700355b3d29171d2"
+SRCREV = "cf48b742ac51b9dff4be7b5534b5c8ec9cd44c2f"
 S = "${WORKDIR}/git"
 
 inherit systemd

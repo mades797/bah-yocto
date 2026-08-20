@@ -2,7 +2,7 @@ SUMMARY = "Adafruit CircuitPython Display Text"
 DESCRIPTION = "Adds Adafruit CircuitPython Display Text to the layer"
 SECTION = "libs"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/LICENSE.txt;md5=c8a713a68fc526c28e9946d088f455ce"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=0eabab13a6595c6c2c76eccef773808a"
 DEPENDS += "python3-setuptools-scm-native"
 SRC_URI = "git://github.com/adafruit/Adafruit_CircuitPython_Display_Text.git;protocol=https;branch=main \
            file://0001-Corrected-license-field-in-pyproject.toml.patch;patchdir=.. \

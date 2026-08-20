@@ -8,10 +8,12 @@ SRC_URI:append = " \
 "
 
 do_install:append() {
-    install -d /data/update
+    install -d ${D}/data/update
+    install -d ${D}/data/default
     install -m 0755 "${WORKDIR}/update.sh" "${D}${bindir}/update.sh"
 }
 
 inherit systemd
 SYSTEMD_SERVICE:${PN} = "swupdate.service"
 SYSTEMD_AUTO_ENABLE = "enable"
+FILES:${PN} += "/data"
