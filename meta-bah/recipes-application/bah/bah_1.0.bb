@@ -4,10 +4,10 @@ SECTION = "app"
 LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=d0c5aeb84cc8f2d4863f96e4424bed86"
 DEPENDS += "python3-setuptools-native python3-wheel-native"
-SRC_URI = "git:///home/maxime/bah/;protocol=file;branch=feature/audio-outputs \
+SRC_URI = "git://github.com/mades797/bah.git;protocol=https;branch=feature/display-controller \
            file://bah.service \
 "
-SRCREV = "cf48b742ac51b9dff4be7b5534b5c8ec9cd44c2f"
+SRCREV = "f717f43c9caee572de1513d3e6da32088654a273"
 S = "${WORKDIR}/git"
 
 inherit systemd
@@ -24,4 +24,5 @@ FILES:${PN} += "\
     ${systemd_system_unitdir}/bah.service \
     ${bindir}/main.py \
 "
+RDEPENDS:${PN} += "display-controller"
 BBCLASSEXTEND = ""

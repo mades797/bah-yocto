@@ -42,6 +42,9 @@ IMAGE_INSTALL:append = " iw"
 IMAGE_INSTALL:append = " python3-python-vlc"
 IMAGE_INSTALL:append = " python3-systemd"
 IMAGE_INSTALL:append = " swupdate"
+IMAGE_INSTALL:append = " libubootenv-bin"
+IMAGE_INSTALL:append = " python3-pybind11"
+IMAGE_INSTALL:append = " display-controller"
 
 # Debugging tools
 IMAGE_INSTALL:append = " nano"

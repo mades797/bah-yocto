@@ -1,8 +1,12 @@
 #!/bin/sh
 set -e
-BUTTON1="0"
-BUTTON2="0"
+BUTTON1="0"  # gpio 13
+BUTTON2="0"  # gpio 6
 DEFAULT="0"
+
+OUT_FILE="/root/sw-update-$(date).log"
+{ echo "raspi-gpio get 13:"; raspi-gpio get 13; echo "raspi-gpio get 6:"; raspi-gpio get 6; echo "raspi-gpio get 26:"; raspi-gpio get 26; echo "raspi-gpio get 27:"; raspi-gpio get 27; echo "raspi-gpio get 22:"; raspi-gpio get 22; } >> "${OUT_FILE}"
+# exit 0
 
 if raspi-gpio get 13 | grep 'level=0'; then
     BUTTON1="1"
@@ -12,7 +16,7 @@ if raspi-gpio get 22 | grep 'level=0'; then
     BUTTON2="1"
 fi
 
-if [ "${BUTTON1}" == "1" ] && [ "${BUTTON2}" == "1" ]; then
+if [ "${BUTTON1}" = "1" ] && [ "${BUTTON2}" = "1" ]; then
     echo "Buttons pressed. Using default"
     DEFAULT="1"
     IMAGE_DIR="/data/default"
@@ -33,7 +37,7 @@ if [ -n "${FILE}" ]; then
     if ! mountpoint -q /boot; then
         mount /dev/mmcblk0p1 /boot/
     fi
-    if [ "${DEFAULT}" == "1" ]; then
+    if [ "${DEFAULT}" = "1" ]; then
         swupdate -e "stable,${COPY}" -H raspberrypi0-2w:1.0 -i "${FILE}" -v -p 'reboot'
     else
         swupdate -e "stable,${COPY}" -H raspberrypi0-2w:1.0 -i "${FILE}" -v
@@ -44,4 +48,3 @@ else
     echo "No update file found. Exiting."
     exit "${DEFAULT}"
 fi
-
